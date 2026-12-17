@@ -1,5 +1,6 @@
+# 🎰 Ruleta de Casino (POO en Java)
 
----
+Juego de ruleta de casino por consola escrito en Java para practicar programación orientada a objetos: jugadores con su propio saldo, apuestas, banca y pagos según el tipo de apuesta.
 
 ## 🎮 Interacción en consola
 
